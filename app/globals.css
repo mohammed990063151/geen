@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #2a3354;
+  --navy-deep: #1e2540;
+  --navy-ink: #161c33;
+  --orange: #ff5b00;
+  --orange-hover: #ff7a33;
+  --silver: #d1d3d4;
+  --paper: #f4f5f5;
+  --muted: #c5c9d6;
+  --line: rgba(209, 211, 212, 0.16);
+  --background: var(--navy-deep);
+  --foreground: var(--paper);
+}
+
+@theme inline {
+  --color-navy: var(--navy);
+  --color-navy-deep: var(--navy-deep);
+  --color-navy-ink: var(--navy-ink);
+  --color-orange: var(--orange);
+  --color-orange-hover: var(--orange-hover);
+  --color-silver: var(--silver);
+  --color-paper: var(--paper);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-tajawal), var(--font-source), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background:
+    radial-gradient(900px 480px at 100% -10%, rgba(255, 91, 0, 0.16), transparent 55%),
+    radial-gradient(700px 420px at 0% 20%, rgba(209, 211, 212, 0.06), transparent 50%),
+    var(--navy-deep);
+  color: var(--paper);
+  min-height: 100dvh;
+}
+
+::selection {
+  background: var(--orange);
+  color: white;
+}
+
+:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: 1rem;
+  top: 0.75rem;
+  z-index: 80;
+  transform: translateY(-150%);
+  border-radius: 999px;
+  background: var(--orange);
+  color: white;
+  padding: 0.6rem 1rem;
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.font-arabic {
+  font-family: var(--font-tajawal), var(--font-source), sans-serif;
+}
+
+.font-latin {
+  font-family: var(--font-source), var(--font-tajawal), sans-serif;
+}
+
+.brand-wedge {
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+[dir="ltr"] .brand-wedge {
+  clip-path: polygon(100% 0, 0 50%, 100% 100%);
+}
+
+.hero-media {
+  animation: kenburns 22s ease-in-out alternate infinite;
+  transform-origin: center;
+}
+
+@keyframes kenburns {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
+
+.marquee-track {
+  animation: marquee 42s linear infinite;
+}
+
+.marquee-fast {
+  animation-duration: 26s;
+}
+
+.snap-rail {
+  scrollbar-width: none;
+}
+
+.snap-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-media,
+  .marquee-track {
+    animation: none;
+  }
+}

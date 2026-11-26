@@ -1,0 +1,253 @@
+{
+  "meta": {
+    "title": "GHEEN",
+    "description": "Gheen is an event company. We hold the details so the moment stays: design, construction, audiovisuals, hospitality, and documentation.",
+    "eventsTitle": "Events",
+    "eventsDescription": "Search Gheen's season and filter by category, date, and price.",
+    "zonesTitle": "Zones",
+    "zonesDescription": "Six zones in Gheen's season, from Light Plaza to Hospitality Majlis.",
+    "bookTitle": "Book tickets",
+    "bookDescription": "Request tickets for an event in Gheen's season.",
+    "contactTitle": "Contact",
+    "contactDescription": "Write to Gheen or read the common questions."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "works": "Our work",
+    "enquire": "Make an enquiry",
+    "events": "Events",
+    "zones": "Zones",
+    "contact": "Contact",
+    "book": "Book tickets",
+    "menu": "Open menu",
+    "menuTitle": "Menu",
+    "close": "Close menu",
+    "language": "العربية",
+    "primary": "Primary"
+  },
+  "hero": {
+    "kicker": "Event management company",
+    "headline": "We build the experience from the first detail to the last moment",
+    "lead": "From the idea to the stage: design, construction, sound and image, hospitality, and documentation in one team.",
+    "enquire": "Make an enquiry",
+    "services": "Our services",
+    "scroll": "Discover",
+    "book": "Book tickets",
+    "explore": "Explore events",
+    "next": "Next event",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Min",
+    "seconds": "Sec"
+  },
+  "marquee": {
+    "label": "What we stage"
+  },
+  "zones": {
+    "eyebrow": "Zones",
+    "title": "Six places, one moment each",
+    "subtitle": "The plaza, the table, the field, the garden, the stage, and the majlis. Choose the place before the night.",
+    "count": "{count} events",
+    "open": "Enter the zone"
+  },
+  "upcoming": {
+    "eyebrow": "Coming up",
+    "title": "What follows this moment",
+    "all": "All events",
+    "prev": "Previous events",
+    "next": "Next events",
+    "empty": "Nothing in this category right now."
+  },
+  "pillars": {
+    "eyebrow": "About",
+    "title": "Events made so the moment stays"
+  },
+  "stats": {
+    "eyebrow": "Gheen in numbers"
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Six paths, held by one team"
+  },
+  "works": {
+    "eyebrow": "Event types",
+    "title": "Occasions we take from idea to night",
+    "subtitle": "Photographs from work staged in the room. Drag the rail, or pick a type.",
+    "prev": "Previous type",
+    "next": "Next type"
+  },
+  "enquiry": {
+    "eyebrow": "Enquiry",
+    "title": "Start the conversation about your event",
+    "subtitle": "A client, a supplier, or a role. This form keeps the request in this session and does not send mail until it is connected.",
+    "role": "Request type",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Mobile",
+    "message": "Message",
+    "submit": "Send",
+    "success": "Your request stays in this session. It is not delivered to a real inbox until the form is connected.",
+    "roles": {
+      "client": "Client",
+      "supplier": "Supplier",
+      "employment": "Employment"
+    },
+    "hints": {
+      "client": "The occasion, the city, and an approximate date.",
+      "supplier": "What you provide, and the city you work in.",
+      "employment": "The experience you carry, and the role you are looking for."
+    }
+  },
+  "partners": {
+    "eyebrow": "Partners",
+    "title": "Who holds the thread with us",
+    "subtitle": "Operating names for this season, not borrowed logos."
+  },
+  "newsletter": {
+    "eyebrow": "Notes",
+    "title": "Hear about the moment before the plaza lights up",
+    "subtitle": "Leave your email for new dates. This form is a preview and will not send mail until email is connected.",
+    "placeholder": "you@email.com",
+    "submit": "Notify me",
+    "success": "We kept your address for this session. No message is sent until email is connected.",
+    "email": "That email looks incomplete."
+  },
+  "footer": {
+    "explore": "Explore",
+    "services": "Services",
+    "zones": "Zones",
+    "contact": "Contact",
+    "rights": "All rights reserved."
+  },
+  "events": {
+    "eyebrow": "Program",
+    "title": "Every night of the season",
+    "subtitle": "Twelve events. Filter them, or search by name.",
+    "search": "Search events",
+    "searchLabel": "Search",
+    "category": "Category",
+    "when": "Date",
+    "price": "Price",
+    "sort": "Sort",
+    "all": "All",
+    "month": "This month",
+    "within30": "Next 30 days",
+    "later": "Later",
+    "low": "Under 200",
+    "mid": "200 – 500",
+    "high": "Over 500",
+    "soon": "Soonest",
+    "priceAsc": "Price: low",
+    "priceDesc": "Price: high",
+    "titleSort": "Name",
+    "results": "{count} results",
+    "empty": "No event matches this search. Try another category or clear the filters.",
+    "clear": "Clear filters",
+    "from": "From",
+    "details": "Details",
+    "back": "All events",
+    "about": "About",
+    "where": "Place",
+    "schedule": "Times",
+    "tickets": "Tickets",
+    "similar": "Nearby events",
+    "zone": "Zone"
+  },
+  "categories": {
+    "concerts": "Concerts",
+    "dining": "Dining",
+    "sports": "Sport",
+    "family": "Family"
+  },
+  "zonesPage": {
+    "eyebrow": "Season map",
+    "title": "The six zones",
+    "subtitle": "Each zone holds one kind of moment. The events inside follow the place.",
+    "events": "Events in this zone",
+    "empty": "No events are scheduled in this zone yet.",
+    "back": "All zones"
+  },
+  "booking": {
+    "eyebrow": "Tickets",
+    "title": "Booking request",
+    "steps": {
+      "tickets": "Tickets",
+      "details": "Details",
+      "summary": "Summary",
+      "done": "Confirmation"
+    },
+    "progress": "Step {current} of {total}",
+    "event": "Event",
+    "chooseEvent": "Choose an event",
+    "tier": "Seat",
+    "standard": "Standard seat",
+    "vip": "Close seat",
+    "standardHint": "Zone entry and the base seat.",
+    "vipHint": "A seat closer to the moment, at a higher price.",
+    "quantity": "Tickets",
+    "decrease": "Remove a ticket",
+    "increase": "Add a ticket",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Mobile",
+    "notes": "Notes",
+    "notesHint": "A closer seat, a step-free path, or a companion's name.",
+    "next": "Next",
+    "back": "Back",
+    "confirm": "Confirm request",
+    "edit": "Edit",
+    "total": "Total",
+    "perTicket": "each",
+    "successTitle": "Request created",
+    "successBody": "Keep the reference. This version does not charge a card or issue a paid ticket. Confirmation happens when ticketing is connected.",
+    "reference": "Reference",
+    "copy": "Copy number",
+    "copied": "Copied",
+    "again": "Another booking",
+    "browse": "Browse events",
+    "missing": "Choose an event first.",
+    "errors": {
+      "event": "Choose an event.",
+      "name": "Enter the full name.",
+      "email": "That email is not valid.",
+      "phone": "The mobile number looks incomplete.",
+      "notes": "That note is too long."
+    }
+  },
+  "contact": {
+    "eyebrow": "Gheen",
+    "title": "Contact",
+    "subtitle": "A question about a ticket, a partnership, or a detail in one of the zones.",
+    "faq": "Common questions",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Mobile",
+    "topic": "Topic",
+    "message": "Message",
+    "submit": "Send",
+    "topics": {
+      "tickets": "Tickets",
+      "zones": "Zones",
+      "partners": "Partnership",
+      "other": "Other"
+    },
+    "success": "Your message stays in this session. It is not delivered to a real inbox until the form is connected.",
+    "errors": {
+      "name": "Enter your name.",
+      "email": "That email is not valid.",
+      "phone": "The mobile number looks incomplete.",
+      "message": "Write a clearer message, at least ten characters."
+    }
+  },
+  "common": {
+    "skip": "Skip to content",
+    "errorTitle": "This page could not load",
+    "errorBody": "Something failed while rendering. Try again, or return home.",
+    "retry": "Try again",
+    "notFoundTitle": "This page is not in the season",
+    "notFoundBody": "The link does not match an event or a zone.",
+    "home": "Back home"
+  }
+}
