@@ -4,6 +4,7 @@ import Image from "next/image";
 import { ChevronDown } from "lucide-react";
 import { motion, useMotionValue, useReducedMotion, useScroll, useTransform, type MotionValue } from "framer-motion";
 import { useLocale, useTranslations } from "next-intl";
+import { useEffect, useState } from "react";
 import { siteConfig } from "@/config/site";
 import { Container } from "@/components/layout/Container";
 import { Link } from "@/i18n/routing";
@@ -19,7 +20,11 @@ const diamonds = [
 export function Hero(): React.ReactElement {
   const t = useTranslations("hero");
   const locale = useLocale();
-  const reduce = useReducedMotion();
+  const reduceMotion = useReducedMotion();
+  const [motionReady, setMotionReady] = useState(false);
+  useEffect(() => setMotionReady(true), []);
+  // Defer reduced-motion branching until after mount so SSR markup matches hydration.
+  const reduce = !motionReady || Boolean(reduceMotion);
   const arabic = locale !== "en";
   const tagline = arabic ? siteConfig.taglineAr : siteConfig.taglineEn;
   const words = t("headline").split(" ");
@@ -56,13 +61,11 @@ export function Hero(): React.ReactElement {
           className="hero-media object-cover object-[center_30%]"
         />
       </motion.div>
-      {reduce ? null : (
-        <motion.div
-          aria-hidden
-          className="pointer-events-none absolute h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-orange/25 blur-3xl"
-          style={{ left: pointerX, top: pointerY, opacity: glowOn }}
-        />
-      )}
+      <motion.div
+        aria-hidden
+        className="pointer-events-none absolute h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-orange/25 blur-3xl"
+        style={{ left: pointerX, top: pointerY, opacity: reduce ? 0 : glowOn }}
+      />
       <div className="absolute inset-0 bg-gradient-to-t from-navy-deep via-navy-deep/45 to-navy-deep/20" />
       <div className="absolute inset-y-0 start-0 w-[72%] bg-gradient-to-r from-navy-deep/80 via-navy-deep/45 to-transparent rtl:bg-gradient-to-l" />
       <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-navy-deep to-transparent" />
@@ -118,13 +121,13 @@ export function Hero(): React.ReactElement {
           transition={{ duration: 0.5, delay: 0.45 }}
         >
           <Link
-            href={{ pathname: "/", hash: "enquiry" }}
+            href="/contact"
             className="inline-flex h-12 items-center rounded-full bg-orange px-6 font-semibold text-white transition-colors duration-300 hover:bg-orange-hover"
           >
             {t("enquire")}
           </Link>
           <Link
-            href={{ pathname: "/", hash: "services" }}
+            href={{ pathname: "/explore", hash: "services" }}
             className="inline-flex h-12 items-center rounded-full bg-white/10 px-6 font-semibold text-paper ring-1 ring-white/25 transition-colors duration-300 hover:bg-white/15"
           >
             {t("services")}
@@ -135,7 +138,10 @@ export function Hero(): React.ReactElement {
           animate={reduce ? undefined : { y: [0, 8, 0] }}
           transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
         >
-          <Link href={{ pathname: "/", hash: "services" }} className="inline-flex items-center gap-2 text-sm font-semibold text-silver">
+          <Link
+            href={{ pathname: "/explore", hash: "services" }}
+            className="inline-flex items-center gap-2 text-sm font-semibold text-silver"
+          >
             {t("scroll")}
             <ChevronDown className="h-4 w-4" />
           </Link>

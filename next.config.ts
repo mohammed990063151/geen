@@ -13,6 +13,9 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  async rewrites() {
+    return [{ source: "/fernhollow", destination: "/fernhollow/index.html" }];
+  },
 };
 
 export default withNextIntl(nextConfig);

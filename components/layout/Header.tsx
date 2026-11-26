@@ -12,9 +12,9 @@ import { cn } from "@/lib/utils";
 import { useSearchParams } from "next/navigation";
 
 const links = [
-  { href: { pathname: "/", hash: "about" }, key: "about" },
-  { href: { pathname: "/", hash: "services" }, key: "services" },
-  { href: { pathname: "/", hash: "works" }, key: "works" },
+  { href: { pathname: "/explore", hash: "about" }, key: "about" },
+  { href: { pathname: "/explore", hash: "services" }, key: "services" },
+  { href: { pathname: "/explore", hash: "works" }, key: "works" },
   { href: "/contact", key: "contact" },
 ] as const;
 
@@ -83,7 +83,7 @@ export function Header(): React.ReactElement {
             {t("language")}
           </Link>
           <Link
-            href={{ pathname: "/", hash: "enquiry" }}
+            href="/contact"
             className="hidden h-11 items-center rounded-full bg-orange px-4 text-sm font-semibold text-white transition-colors duration-300 hover:bg-orange-hover sm:inline-flex"
           >
             {t("enquire")}
@@ -121,7 +121,7 @@ export function Header(): React.ReactElement {
                   ))}
                 </nav>
                 <Button asChild size="lg" className="mt-6">
-                  <Link href={{ pathname: "/", hash: "enquiry" }} onClick={() => setOpen(false)}>
+                  <Link href="/contact" onClick={() => setOpen(false)}>
                     {t("enquire")}
                   </Link>
                 </Button>

@@ -6,6 +6,7 @@ import { getMessages, getTranslations, setRequestLocale } from "next-intl/server
 import { Suspense } from "react";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { SiteChrome } from "@/components/layout/SiteChrome";
 import { ScrollProgress } from "@/components/motion/ScrollProgress";
 import { isLocale, routing, type Locale } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
@@ -78,15 +79,22 @@ export default async function LocaleLayout({
     >
       <body className={cn("min-h-dvh antialiased", locale === "ar" ? "font-arabic" : "font-latin")}>
         <NextIntlClientProvider messages={messages}>
-          <ScrollProgress />
-          <a className="skip-link" href="#main">
-            {t("skip")}
-          </a>
-          <Suspense fallback={<div className="h-16 sm:h-20" />}>
-            <Header />
-          </Suspense>
-          <main id="main">{children}</main>
-          <Footer />
+          <SiteChrome
+            header={
+              <>
+                <ScrollProgress />
+                <a className="skip-link" href="#main">
+                  {t("skip")}
+                </a>
+                <Suspense fallback={<div className="h-16 sm:h-20" />}>
+                  <Header />
+                </Suspense>
+              </>
+            }
+            footer={<Footer />}
+          >
+            <main id="main">{children}</main>
+          </SiteChrome>
         </NextIntlClientProvider>
       </body>
     </html>

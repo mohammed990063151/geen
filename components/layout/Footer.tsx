@@ -24,9 +24,9 @@ export async function Footer(): Promise<React.ReactElement> {
           <h2 className="text-sm font-semibold text-orange">{t("explore")}</h2>
           <ul className="mt-4 space-y-2 text-sm">
             <li><Link className="hover:text-orange" href="/">{nav("home")}</Link></li>
-            <li><Link className="hover:text-orange" href={{ pathname: "/", hash: "about" }}>{nav("about")}</Link></li>
-            <li><Link className="hover:text-orange" href={{ pathname: "/", hash: "services" }}>{nav("services")}</Link></li>
-            <li><Link className="hover:text-orange" href={{ pathname: "/", hash: "works" }}>{nav("works")}</Link></li>
+            <li><Link className="hover:text-orange" href="/explore">{nav("about")}</Link></li>
+            <li><Link className="hover:text-orange" href={{ pathname: "/explore", hash: "services" }}>{nav("services")}</Link></li>
+            <li><Link className="hover:text-orange" href={{ pathname: "/explore", hash: "works" }}>{nav("works")}</Link></li>
             <li><Link className="hover:text-orange" href="/contact">{nav("contact")}</Link></li>
           </ul>
         </div>
@@ -35,7 +35,7 @@ export async function Footer(): Promise<React.ReactElement> {
           <ul className="mt-4 space-y-2 text-sm">
             {services.map((service) => (
               <li key={service.id}>
-                <Link className="hover:text-orange" href={{ pathname: "/", hash: "services" }}>
+                <Link className="hover:text-orange" href={{ pathname: "/explore", hash: "services" }}>
                   {pick(locale, service.title)}
                 </Link>
               </li>

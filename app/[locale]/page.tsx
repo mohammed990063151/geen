@@ -1,13 +1,6 @@
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { Hero } from "@/components/home/Hero";
-import { PulseMarquee } from "@/components/home/PulseMarquee";
-import { StatsSection } from "@/components/home/StatsSection";
-import { ServicesSection } from "@/components/home/ServicesSection";
-import { PillarsSection } from "@/components/home/PillarsSection";
-import { EventTypesSection } from "@/components/home/EventTypesSection";
-import { PartnersSection } from "@/components/home/PartnersSection";
-import { EnquirySection } from "@/components/home/EnquirySection";
+import { ValleyHome } from "@/components/home/ValleyHome";
 import { isLocale } from "@/i18n/routing";
 
 export default async function HomePage({
@@ -18,16 +11,5 @@ export default async function HomePage({
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   setRequestLocale(locale);
-  return (
-    <>
-      <Hero />
-      <PulseMarquee />
-      <StatsSection />
-      <ServicesSection />
-      <PillarsSection />
-      <EventTypesSection />
-      <PartnersSection />
-      <EnquirySection />
-    </>
-  );
+  return <ValleyHome />;
 }
